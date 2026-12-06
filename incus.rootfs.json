@@ -7,16 +7,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "10",
-    "Url": "https://images.linuxcontainers.org/images/almalinux/10/amd64/default/20261204_23%3A08/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/almalinux/10/amd64/default/20261205_23%3A08/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "AA1AECA04AF85C5F64330812F6B77CE5737E323BFF6330660A863AE39A741C29.rootfs.tar.gz",
+    "LocalFileName": "0EDE5E1627272C0B4340B135B874D8A5B5813985D8B7014A55CA59DB501FF817.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/almalinux/10/amd64/default/20261204_23%3A08/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/almalinux/10/amd64/default/20261205_23%3A08/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "AA1AECA04AF85C5F64330812F6B77CE5737E323BFF6330660A863AE39A741C29",
-    "Size": 85743900,
+    "Digest": "0EDE5E1627272C0B4340B135B874D8A5B5813985D8B7014A55CA59DB501FF817",
+    "Size": 85722512,
     "Tags": [
       "10"
     ]
@@ -29,16 +29,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "8",
-    "Url": "https://images.linuxcontainers.org/images/almalinux/8/amd64/default/20261204_23%3A08/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/almalinux/8/amd64/default/20261205_23%3A08/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "6CBCA90685033B5BD9DBF6AB5C665B3B44AA1FAF63AF6774C37E23B5B253E86F.rootfs.tar.gz",
+    "LocalFileName": "27B2E42F0696B2D3B20EDED4D0D617AC95489BE100CB14D585132BC8F09EBFEE.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/almalinux/8/amd64/default/20261204_23%3A08/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/almalinux/8/amd64/default/20261205_23%3A08/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "6CBCA90685033B5BD9DBF6AB5C665B3B44AA1FAF63AF6774C37E23B5B253E86F",
-    "Size": 115490252,
+    "Digest": "27B2E42F0696B2D3B20EDED4D0D617AC95489BE100CB14D585132BC8F09EBFEE",
+    "Size": 115516460,
     "Tags": [
       "8"
     ]
@@ -51,16 +51,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "9",
-    "Url": "https://images.linuxcontainers.org/images/almalinux/9/amd64/default/20261204_23%3A08/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/almalinux/9/amd64/default/20261205_23%3A08/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "99F8F152DF8ED5B51F9613B04FE26C9FC761543C36DBD9D5C2F2DCF1C0B2ED5C.rootfs.tar.gz",
+    "LocalFileName": "1BE7380AB9FBAB8541187AB98E0BB4447A24E6A38D5134107FBC103574E1E9F7.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/almalinux/9/amd64/default/20261204_23%3A08/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/almalinux/9/amd64/default/20261205_23%3A08/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "99F8F152DF8ED5B51F9613B04FE26C9FC761543C36DBD9D5C2F2DCF1C0B2ED5C",
-    "Size": 107648388,
+    "Digest": "1BE7380AB9FBAB8541187AB98E0BB4447A24E6A38D5134107FBC103574E1E9F7",
+    "Size": 107642332,
     "Tags": [
       "9"
     ]
@@ -95,16 +95,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "3.22",
-    "Url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/default/20261204_13%3A00/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/default/20261205_13%3A00/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "ABAF6B21E020579D2B4221F1F655DF3C728AE1BB908EA3A1C38A4D4C4A873789.rootfs.tar.gz",
+    "LocalFileName": "2834ED927031F96396D9A3116FC3B044498F2149CA75E8EF28BB1F3871DDD91B.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/default/20261204_13%3A00/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/default/20261205_13%3A00/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "ABAF6B21E020579D2B4221F1F655DF3C728AE1BB908EA3A1C38A4D4C4A873789",
-    "Size": 3402728,
+    "Digest": "2834ED927031F96396D9A3116FC3B044498F2149CA75E8EF28BB1F3871DDD91B",
+    "Size": 3403268,
     "Tags": [
       "3.22"
     ]
@@ -117,16 +117,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "3.23",
-    "Url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/default/20261204_13%3A00/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/default/20261205_13%3A00/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "744972DA15CB2DCC61B897583010D6B2AF8E1265C38B9952A6221292ABCFF3A1.rootfs.tar.gz",
+    "LocalFileName": "7BD833CDAD933C8BE94504020FDDFC6A1DD18CA3EBFE1DB90318747930ADBE56.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/default/20261204_13%3A00/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/default/20261205_13%3A00/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "744972DA15CB2DCC61B897583010D6B2AF8E1265C38B9952A6221292ABCFF3A1",
-    "Size": 3455312,
+    "Digest": "7BD833CDAD933C8BE94504020FDDFC6A1DD18CA3EBFE1DB90318747930ADBE56",
+    "Size": 3456264,
     "Tags": [
       "3.23"
     ]
@@ -139,16 +139,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "3.24",
-    "Url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/default/20261204_13%3A00/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/default/20261205_13%3A00/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "A0C471B134138FEF7011BDB0F8823C07609B0A960B830F35BD1AD8B5B78C17A8.rootfs.tar.gz",
+    "LocalFileName": "A570862DA0DB7747BA1AFDEA13DC875759E7B8B0D9007F3D70574044BFAC319D.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/default/20261204_13%3A00/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/default/20261205_13%3A00/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "A0C471B134138FEF7011BDB0F8823C07609B0A960B830F35BD1AD8B5B78C17A8",
-    "Size": 3467464,
+    "Digest": "A570862DA0DB7747BA1AFDEA13DC875759E7B8B0D9007F3D70574044BFAC319D",
+    "Size": 3465216,
     "Tags": [
       "3.24"
     ]
@@ -161,16 +161,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "3.25",
-    "Url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/default/20261204_13%3A00/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/default/20261205_13%3A00/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "982E6DC1D794D8F4FFE84EC1F49D99BAF19B532E8BC04FA89D6748564F044AA7.rootfs.tar.gz",
+    "LocalFileName": "370951369BD7103F59B2BEAAE723CA499FF791BBDD31252F6F1419E456F4D581.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/default/20261204_13%3A00/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/default/20261205_13%3A00/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "982E6DC1D794D8F4FFE84EC1F49D99BAF19B532E8BC04FA89D6748564F044AA7",
-    "Size": 3482308,
+    "Digest": "370951369BD7103F59B2BEAAE723CA499FF791BBDD31252F6F1419E456F4D581",
+    "Size": 3482664,
     "Tags": [
       "3.25"
     ]
@@ -183,16 +183,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "edge",
-    "Url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/default/20261204_13%3A00/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/default/20261205_13%3A00/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "49486B235CB46ABC8C57E5BF2B4615A893FDB7941C75743D2A05215796D6A903.rootfs.tar.gz",
+    "LocalFileName": "499B7822B2CA4095F0594D80B241C3D69140110763FF2C1517CA7E70329EF96D.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/default/20261204_13%3A00/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/default/20261205_13%3A00/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "49486B235CB46ABC8C57E5BF2B4615A893FDB7941C75743D2A05215796D6A903",
-    "Size": 3483228,
+    "Digest": "499B7822B2CA4095F0594D80B241C3D69140110763FF2C1517CA7E70329EF96D",
+    "Size": 3483192,
     "Tags": [
       "edge"
     ]
@@ -205,16 +205,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "Sisyphus",
-    "Url": "https://images.linuxcontainers.org/images/alt/Sisyphus/amd64/default/20261205_01%3A17/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/alt/Sisyphus/amd64/default/20261206_01%3A17/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "27EAD76B5D8C1CB0A1ADBBB03ADFD58F79553DD0B12A406533F788B2BE438862.rootfs.tar.gz",
+    "LocalFileName": "6BF8E64FB19503BB36B27F2B5FF1381B108AFAFC00F2223BF08F96872696DC56.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/alt/Sisyphus/amd64/default/20261205_01%3A17/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/alt/Sisyphus/amd64/default/20261206_01%3A17/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "27EAD76B5D8C1CB0A1ADBBB03ADFD58F79553DD0B12A406533F788B2BE438862",
-    "Size": 244816844,
+    "Digest": "6BF8E64FB19503BB36B27F2B5FF1381B108AFAFC00F2223BF08F96872696DC56",
+    "Size": 244787084,
     "Tags": [
       "Sisyphus"
     ]
@@ -227,16 +227,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "p11",
-    "Url": "https://images.linuxcontainers.org/images/alt/p11/amd64/default/20261205_01%3A17/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/alt/p11/amd64/default/20261206_01%3A17/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "3720E77E1F69BE395EBACCA27CAA1F31713AB3C7A07F4BAE3F7C0C9D43E1D8DA.rootfs.tar.gz",
+    "LocalFileName": "4ABDD282A544FEAA0457123729D8805E18F97BAC21DC5BE8520B4C05373AFC0A.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/alt/p11/amd64/default/20261205_01%3A17/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/alt/p11/amd64/default/20261206_01%3A17/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "3720E77E1F69BE395EBACCA27CAA1F31713AB3C7A07F4BAE3F7C0C9D43E1D8DA",
-    "Size": 228060404,
+    "Digest": "4ABDD282A544FEAA0457123729D8805E18F97BAC21DC5BE8520B4C05373AFC0A",
+    "Size": 228028036,
     "Tags": [
       "p11"
     ]
@@ -249,16 +249,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "2023",
-    "Url": "https://images.linuxcontainers.org/images/amazonlinux/2023/amd64/default/20261205_05%3A09/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/amazonlinux/2023/amd64/default/20261206_05%3A09/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "05F1B9E96D551748DB72D541CF67B7ADEAD1230CC27377DB9FD3FBF2027D4839.rootfs.tar.gz",
+    "LocalFileName": "ECBD57191921F427E87CF32D1486D08E5C1FD2E7545B2CE86B0E95441FF31286.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/amazonlinux/2023/amd64/default/20261205_05%3A09/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/amazonlinux/2023/amd64/default/20261206_05%3A09/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "05F1B9E96D551748DB72D541CF67B7ADEAD1230CC27377DB9FD3FBF2027D4839",
-    "Size": 59829144,
+    "Digest": "ECBD57191921F427E87CF32D1486D08E5C1FD2E7545B2CE86B0E95441FF31286",
+    "Size": 59826396,
     "Tags": [
       "2023"
     ]
@@ -271,16 +271,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "current",
-    "Url": "https://images.linuxcontainers.org/images/archlinux/current/amd64/default/20261205_04%3A47/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/archlinux/current/amd64/default/20261206_04%3A18/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "E038066E86314639DA6773830053865F00D787DA5C10644AB8048D1A27AA4866.rootfs.tar.gz",
+    "LocalFileName": "D1CC90B91C7F18C3BDFC7173D54AAD84F7AD3AFD6208FCE82971245950FBD68F.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/archlinux/current/amd64/default/20261205_04%3A47/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/archlinux/current/amd64/default/20261206_04%3A18/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "E038066E86314639DA6773830053865F00D787DA5C10644AB8048D1A27AA4866",
-    "Size": 187702876,
+    "Digest": "D1CC90B91C7F18C3BDFC7173D54AAD84F7AD3AFD6208FCE82971245950FBD68F",
+    "Size": 187816472,
     "Tags": [
       "current"
     ]
@@ -293,16 +293,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "1.38.0",
-    "Url": "https://images.linuxcontainers.org/images/busybox/1.38.0/amd64/default/20261205_06%3A00/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/busybox/1.38.0/amd64/default/20261206_06%3A00/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "90384E7ACBB195D62372A7BF06F2C53E2B7D591DF9BA108B52CF7F1FF52255BD.rootfs.tar.gz",
+    "LocalFileName": "8E709083A1E92025FB1DF9FC1D71ADF28B6E7C8D7BA0B21C2B948EA8EF27024F.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/busybox/1.38.0/amd64/default/20261205_06%3A00/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/busybox/1.38.0/amd64/default/20261206_06%3A00/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "90384E7ACBB195D62372A7BF06F2C53E2B7D591DF9BA108B52CF7F1FF52255BD",
-    "Size": 1084272,
+    "Digest": "8E709083A1E92025FB1DF9FC1D71ADF28B6E7C8D7BA0B21C2B948EA8EF27024F",
+    "Size": 1084092,
     "Tags": [
       "1.38.0"
     ]
@@ -315,16 +315,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "current",
-    "Url": "https://images.linuxcontainers.org/images/cachyos/current/amd64/default/20261205_02%3A54/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/cachyos/current/amd64/default/20261206_02%3A54/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "7C37819D05E441E2D4450859002B77BAA17E198A69DA1E8140A0B5ED56306783.rootfs.tar.gz",
+    "LocalFileName": "F87EEF024D95FED71A309AC554C4CC0B0FEAD21F995419B81F3B916A090FFE0D.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/cachyos/current/amd64/default/20261205_02%3A54/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/cachyos/current/amd64/default/20261206_02%3A54/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "7C37819D05E441E2D4450859002B77BAA17E198A69DA1E8140A0B5ED56306783",
-    "Size": 234297216,
+    "Digest": "F87EEF024D95FED71A309AC554C4CC0B0FEAD21F995419B81F3B916A090FFE0D",
+    "Size": 234457188,
     "Tags": [
       "current"
     ]
@@ -337,16 +337,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "10-Stream",
-    "Url": "https://images.linuxcontainers.org/images/centos/10-Stream/amd64/default/20261204_07%3A43/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/centos/10-Stream/amd64/default/20261206_07%3A08/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "5A82BCC511B4E0A2EDEF2A4874C8DB953D9DEC50EEB0D69F3100551923984541.rootfs.tar.gz",
+    "LocalFileName": "6D6F3AD68EC7FFF8DE37A66F4C22AD98F88B770A027B013910E2E5692B0A21B7.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/centos/10-Stream/amd64/default/20261204_07%3A43/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/centos/10-Stream/amd64/default/20261206_07%3A08/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "5A82BCC511B4E0A2EDEF2A4874C8DB953D9DEC50EEB0D69F3100551923984541",
-    "Size": 88315500,
+    "Digest": "6D6F3AD68EC7FFF8DE37A66F4C22AD98F88B770A027B013910E2E5692B0A21B7",
+    "Size": 88325796,
     "Tags": [
       "10-Stream"
     ]
@@ -359,16 +359,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "9-Stream",
-    "Url": "https://images.linuxcontainers.org/images/centos/9-Stream/amd64/default/20261204_07%3A08/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/centos/9-Stream/amd64/default/20261206_07%3A08/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "2480C3A73AA3C74D59276060A85EF5BED9C0481E4AFB94D007374CFBB5890146.rootfs.tar.gz",
+    "LocalFileName": "BEBD75E7B2E6161A237F3BCB855C2151C09D4EAC8C8F0FA3A93038021E688A9B.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/centos/9-Stream/amd64/default/20261204_07%3A08/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/centos/9-Stream/amd64/default/20261206_07%3A08/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "2480C3A73AA3C74D59276060A85EF5BED9C0481E4AFB94D007374CFBB5890146",
-    "Size": 141576312,
+    "Digest": "BEBD75E7B2E6161A237F3BCB855C2151C09D4EAC8C8F0FA3A93038021E688A9B",
+    "Size": 141569728,
     "Tags": [
       "9-Stream"
     ]
@@ -381,16 +381,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "bookworm",
-    "Url": "https://images.linuxcontainers.org/images/debian/bookworm/amd64/default/20261205_05%3A24/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/debian/bookworm/amd64/default/20261206_05%3A24/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "8623D151B83A19B69DAF1CA2FB2CEBF2360AD66AEC565B69E7E386D8C7B2271D.rootfs.tar.gz",
+    "LocalFileName": "743894120419392810383FCE5CED0E8A6856D61210D6EA055BA4F5583EDE0B45.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/debian/bookworm/amd64/default/20261205_05%3A24/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/debian/bookworm/amd64/default/20261206_05%3A24/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "8623D151B83A19B69DAF1CA2FB2CEBF2360AD66AEC565B69E7E386D8C7B2271D",
-    "Size": 98749056,
+    "Digest": "743894120419392810383FCE5CED0E8A6856D61210D6EA055BA4F5583EDE0B45",
+    "Size": 98745032,
     "Tags": [
       "bookworm"
     ]
@@ -403,16 +403,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "forky",
-    "Url": "https://images.linuxcontainers.org/images/debian/forky/amd64/default/20261205_05%3A24/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/debian/forky/amd64/default/20261206_05%3A24/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "D5A306836C8E22BBB96B499CB5068D57373B264EA900F2579779AA8083E4A33A.rootfs.tar.gz",
+    "LocalFileName": "FB0BF796DD1A95FAD65CF455715DA162C7DFE445D3AB2F77C5A28A2FB00D93C5.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/debian/forky/amd64/default/20261205_05%3A24/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/debian/forky/amd64/default/20261206_05%3A24/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "D5A306836C8E22BBB96B499CB5068D57373B264EA900F2579779AA8083E4A33A",
-    "Size": 93980968,
+    "Digest": "FB0BF796DD1A95FAD65CF455715DA162C7DFE445D3AB2F77C5A28A2FB00D93C5",
+    "Size": 94029400,
     "Tags": [
       "forky"
     ]
@@ -425,16 +425,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "trixie",
-    "Url": "https://images.linuxcontainers.org/images/debian/trixie/amd64/default/20261205_05%3A24/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/debian/trixie/amd64/default/20261206_05%3A24/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "102D1C4DA1E203DB6DDABB3A028A819AD42021EE7CE6838452FAA4B2238321D6.rootfs.tar.gz",
+    "LocalFileName": "3898B73DAE575FCA10B6A7CDB45611EBCE98A033085CCF51337FEB3B7453F21A.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/debian/trixie/amd64/default/20261205_05%3A24/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/debian/trixie/amd64/default/20261206_05%3A24/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "102D1C4DA1E203DB6DDABB3A028A819AD42021EE7CE6838452FAA4B2238321D6",
-    "Size": 93237776,
+    "Digest": "3898B73DAE575FCA10B6A7CDB45611EBCE98A033085CCF51337FEB3B7453F21A",
+    "Size": 93232920,
     "Tags": [
       "trixie"
     ]
@@ -447,16 +447,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "daedalus",
-    "Url": "https://images.linuxcontainers.org/images/devuan/daedalus/amd64/default/20261204_11%3A50/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/devuan/daedalus/amd64/default/20261205_11%3A50/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "352DC4C49BBC69E1BA1A3969C82E7CF90870995D411BCA781CFA6E755F055B55.rootfs.tar.gz",
+    "LocalFileName": "70EF8CD5CBE2864B41869904148B400EAC84F6B3F65E8A9E0E3B8B7DCCDCC3A2.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/devuan/daedalus/amd64/default/20261204_11%3A50/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/devuan/daedalus/amd64/default/20261205_11%3A50/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "352DC4C49BBC69E1BA1A3969C82E7CF90870995D411BCA781CFA6E755F055B55",
-    "Size": 88177740,
+    "Digest": "70EF8CD5CBE2864B41869904148B400EAC84F6B3F65E8A9E0E3B8B7DCCDCC3A2",
+    "Size": 88177680,
     "Tags": [
       "daedalus"
     ]
@@ -469,16 +469,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "excalibur",
-    "Url": "https://images.linuxcontainers.org/images/devuan/excalibur/amd64/default/20261204_11%3A50/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/devuan/excalibur/amd64/default/20261205_11%3A50/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "26C8FD19953F5EA6993FA5338F197AAD009904728B23AEDCE20746756564C1CC.rootfs.tar.gz",
+    "LocalFileName": "0AF657DCB1F37456CD6E8EE7F94F05F26E7E857E17932027A168169AF8464C38.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/devuan/excalibur/amd64/default/20261204_11%3A50/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/devuan/excalibur/amd64/default/20261205_11%3A50/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "26C8FD19953F5EA6993FA5338F197AAD009904728B23AEDCE20746756564C1CC",
-    "Size": 84141408,
+    "Digest": "0AF657DCB1F37456CD6E8EE7F94F05F26E7E857E17932027A168169AF8464C38",
+    "Size": 84150512,
     "Tags": [
       "excalibur"
     ]
@@ -491,16 +491,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "43",
-    "Url": "https://images.linuxcontainers.org/images/fedora/43/amd64/default/20261204_20%3A33/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/fedora/43/amd64/default/20261205_20%3A33/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "721A738037B5B2EFDA6BA885ABB18B2990381820BB003A8A8D4FE1C8BD795AEB.rootfs.tar.gz",
+    "LocalFileName": "AEA44E4B58C5A6F625E75A5120537B7A7D63A5095EE35413EEFFB885D5C504D5.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/fedora/43/amd64/default/20261204_20%3A33/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/fedora/43/amd64/default/20261205_20%3A33/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "721A738037B5B2EFDA6BA885ABB18B2990381820BB003A8A8D4FE1C8BD795AEB",
-    "Size": 97197104,
+    "Digest": "AEA44E4B58C5A6F625E75A5120537B7A7D63A5095EE35413EEFFB885D5C504D5",
+    "Size": 97211308,
     "Tags": [
       "43"
     ]
@@ -513,16 +513,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "44",
-    "Url": "https://images.linuxcontainers.org/images/fedora/44/amd64/default/20261204_20%3A33/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/fedora/44/amd64/default/20261205_20%3A33/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "7D92E57BFEC6A8640F42E66F5DEBF8986A5BC135113CBCF4313214AC6F758633.rootfs.tar.gz",
+    "LocalFileName": "1DDC389B178395CF3EECE5A56397894F8EDDD87D3FD913FE4EA867606B9E4FFA.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/fedora/44/amd64/default/20261204_20%3A33/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/fedora/44/amd64/default/20261205_20%3A33/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "7D92E57BFEC6A8640F42E66F5DEBF8986A5BC135113CBCF4313214AC6F758633",
-    "Size": 99437240,
+    "Digest": "1DDC389B178395CF3EECE5A56397894F8EDDD87D3FD913FE4EA867606B9E4FFA",
+    "Size": 99444700,
     "Tags": [
       "44"
     ]
@@ -535,16 +535,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "45",
-    "Url": "https://images.linuxcontainers.org/images/fedora/45/amd64/default/20261204_20%3A33/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/fedora/45/amd64/default/20261205_20%3A33/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "1A8A9F14C4FF1A95267A1C41F47A16F877917E2E1A86B1A151D4984466CCA3EA.rootfs.tar.gz",
+    "LocalFileName": "C13C7BAA753D38E0F1669226C0FDDC394628CEA2AD8062C9969FC9A3333C4C5D.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/fedora/45/amd64/default/20261204_20%3A33/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/fedora/45/amd64/default/20261205_20%3A33/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "1A8A9F14C4FF1A95267A1C41F47A16F877917E2E1A86B1A151D4984466CCA3EA",
-    "Size": 138619516,
+    "Digest": "C13C7BAA753D38E0F1669226C0FDDC394628CEA2AD8062C9969FC9A3333C4C5D",
+    "Size": 138446584,
     "Tags": [
       "45"
     ]
@@ -557,16 +557,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "current",
-    "Url": "https://images.linuxcontainers.org/images/kali/current/amd64/default/20261204_17%3A14/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/kali/current/amd64/default/20261205_17%3A14/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "B587C5AD5C4C821AC35B0ED6A1BBECE545A03863F30EE78620D4F309649EF305.rootfs.tar.gz",
+    "LocalFileName": "E61F5E1519A045316ECF3EA6CA8B91F39C50839AAAF22DF9511B0BD9109F2C56.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/kali/current/amd64/default/20261204_17%3A14/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/kali/current/amd64/default/20261205_17%3A14/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "B587C5AD5C4C821AC35B0ED6A1BBECE545A03863F30EE78620D4F309649EF305",
-    "Size": 82282628,
+    "Digest": "E61F5E1519A045316ECF3EA6CA8B91F39C50839AAAF22DF9511B0BD9109F2C56",
+    "Size": 82291124,
     "Tags": [
       "current"
     ]
@@ -579,16 +579,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "vanessa",
-    "Url": "https://images.linuxcontainers.org/images/mint/vanessa/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/vanessa/amd64/default/20261206_08%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "C9928E6632325D1E1937214D6199DAC763BFF7E78D8D3703E09EDEFB4D748F55.rootfs.tar.gz",
+    "LocalFileName": "267CD3D3A50707092C727959D79E470896CD2C9CED840A75B87630F845903292.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/vanessa/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/vanessa/amd64/default/20261206_08%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "C9928E6632325D1E1937214D6199DAC763BFF7E78D8D3703E09EDEFB4D748F55",
-    "Size": 249937676,
+    "Digest": "267CD3D3A50707092C727959D79E470896CD2C9CED840A75B87630F845903292",
+    "Size": 250201404,
     "Tags": [
       "vanessa"
     ]
@@ -601,16 +601,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "vera",
-    "Url": "https://images.linuxcontainers.org/images/mint/vera/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/vera/amd64/default/20261206_08%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "D1C567BA0DA4DE7E0D2A549BB59F1E9819DFE0368EA5AC5A497ACCD10EBD0CBC.rootfs.tar.gz",
+    "LocalFileName": "C23C1FD90028BB30A89F6649511BF34CC0D4AFD4FF3E06D02A257C8B9B89C485.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/vera/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/vera/amd64/default/20261206_08%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "D1C567BA0DA4DE7E0D2A549BB59F1E9819DFE0368EA5AC5A497ACCD10EBD0CBC",
-    "Size": 250750148,
+    "Digest": "C23C1FD90028BB30A89F6649511BF34CC0D4AFD4FF3E06D02A257C8B9B89C485",
+    "Size": 250492844,
     "Tags": [
       "vera"
     ]
@@ -623,16 +623,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "victoria",
-    "Url": "https://images.linuxcontainers.org/images/mint/victoria/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/victoria/amd64/default/20261206_08%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "D7068ED73886649EC0047235FF98BEB7AE58D658CBABF7077C19C857B922A1D2.rootfs.tar.gz",
+    "LocalFileName": "2ADF264439378FBDCE09D491873AF770BBE33EC977FC99F60EA2A5ED805BD2DA.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/victoria/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/victoria/amd64/default/20261206_08%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "D7068ED73886649EC0047235FF98BEB7AE58D658CBABF7077C19C857B922A1D2",
-    "Size": 250499680,
+    "Digest": "2ADF264439378FBDCE09D491873AF770BBE33EC977FC99F60EA2A5ED805BD2DA",
+    "Size": 250549928,
     "Tags": [
       "victoria"
     ]
@@ -645,16 +645,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "virginia",
-    "Url": "https://images.linuxcontainers.org/images/mint/virginia/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/virginia/amd64/default/20261206_08%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "F3BE7CBDA7346C45F72CCC6081D0AC80C609860E705572EFDC60C7C0827EEC43.rootfs.tar.gz",
+    "LocalFileName": "228DA8A10D5C329D372467FACFEF4E679279CB49D77733D249930B2D971F6ED8.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/virginia/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/virginia/amd64/default/20261206_08%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "F3BE7CBDA7346C45F72CCC6081D0AC80C609860E705572EFDC60C7C0827EEC43",
-    "Size": 250508920,
+    "Digest": "228DA8A10D5C329D372467FACFEF4E679279CB49D77733D249930B2D971F6ED8",
+    "Size": 250496508,
     "Tags": [
       "virginia"
     ]
@@ -667,16 +667,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "wilma",
-    "Url": "https://images.linuxcontainers.org/images/mint/wilma/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/wilma/amd64/default/20261206_08%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "C53F13F10B6CBAD47333F3E141D9332674BDF3DBCF6F97ACBBF1946CA5F6034A.rootfs.tar.gz",
+    "LocalFileName": "CB8378C41D3A934AE0645C307DAFA5714DA0A43480FAE06F10A929E0F43FC451.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/wilma/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/wilma/amd64/default/20261206_08%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "C53F13F10B6CBAD47333F3E141D9332674BDF3DBCF6F97ACBBF1946CA5F6034A",
-    "Size": 137973840,
+    "Digest": "CB8378C41D3A934AE0645C307DAFA5714DA0A43480FAE06F10A929E0F43FC451",
+    "Size": 137976104,
     "Tags": [
       "wilma"
     ]
@@ -689,16 +689,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "xia",
-    "Url": "https://images.linuxcontainers.org/images/mint/xia/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/xia/amd64/default/20261206_08%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "FB22FCD547DCB6379618B401D482B3A30FC8E379243D2C07AF0BF11F72D02148.rootfs.tar.gz",
+    "LocalFileName": "AA1FC2BE64FAF9B8EFD57AFAC6573C9CAD1A5EB344EF7C83234B20F6BE9FD140.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/xia/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/xia/amd64/default/20261206_08%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "FB22FCD547DCB6379618B401D482B3A30FC8E379243D2C07AF0BF11F72D02148",
-    "Size": 137980140,
+    "Digest": "AA1FC2BE64FAF9B8EFD57AFAC6573C9CAD1A5EB344EF7C83234B20F6BE9FD140",
+    "Size": 137973208,
     "Tags": [
       "xia"
     ]
@@ -711,16 +711,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "zara",
-    "Url": "https://images.linuxcontainers.org/images/mint/zara/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/zara/amd64/default/20261206_08%3A53/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "E32AF183C327339B032F2F0017970102349780915E76D6901286EBA817F41D7C.rootfs.tar.gz",
+    "LocalFileName": "2EA38CAB89BA7329468E347F9403F5A7C2AA8F38C50F81D6A3805B5C31AEA21F.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/zara/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/zara/amd64/default/20261206_08%3A53/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "E32AF183C327339B032F2F0017970102349780915E76D6901286EBA817F41D7C",
-    "Size": 137983228,
+    "Digest": "2EA38CAB89BA7329468E347F9403F5A7C2AA8F38C50F81D6A3805B5C31AEA21F",
+    "Size": 137991192,
     "Tags": [
       "zara"
     ]
@@ -733,16 +733,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "zena",
-    "Url": "https://images.linuxcontainers.org/images/mint/zena/amd64/default/20261205_08%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/mint/zena/amd64/default/20261206_08%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "622C3DA453B6453580AAF18B7E913EBFB39A7BF2503B4BC0848A75C827C8ADF4.rootfs.tar.gz",
+    "LocalFileName": "905BA6476A0E8C353D06B94626251DF9E9DB9AAADFD1F696BCCDC65E3202402A.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/mint/zena/amd64/default/20261205_08%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/mint/zena/amd64/default/20261206_08%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "622C3DA453B6453580AAF18B7E913EBFB39A7BF2503B4BC0848A75C827C8ADF4",
-    "Size": 137981816,
+    "Digest": "905BA6476A0E8C353D06B94626251DF9E9DB9AAADFD1F696BCCDC65E3202402A",
+    "Size": 137956784,
     "Tags": [
       "zena"
     ]
@@ -755,16 +755,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "24.03",
-    "Url": "https://images.linuxcontainers.org/images/openeuler/24.03/amd64/default/20261204_15%3A48/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/openeuler/24.03/amd64/default/20261205_15%3A48/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "6B3A08873C60FEFDDBCD93120FDCC74FDE469992BE230957D333D66332940C57.rootfs.tar.gz",
+    "LocalFileName": "5DEC115041F34E5B106E42FF3C049A3C92018BB437A8979D7122F3BCD31D7476.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/openeuler/24.03/amd64/default/20261204_15%3A48/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/openeuler/24.03/amd64/default/20261205_15%3A48/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "6B3A08873C60FEFDDBCD93120FDCC74FDE469992BE230957D333D66332940C57",
-    "Size": 128281708,
+    "Digest": "5DEC115041F34E5B106E42FF3C049A3C92018BB437A8979D7122F3BCD31D7476",
+    "Size": 128305160,
     "Tags": [
       "24.03"
     ]
@@ -843,16 +843,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "25.12",
-    "Url": "https://images.linuxcontainers.org/images/openwrt/25.12/amd64/default/20261204_11%3A57/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/openwrt/25.12/amd64/default/20261205_11%3A57/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "411253339A2910F6FB4E5ABEEBF81AA38324C3683156C04A0331F6243F7C9F08.rootfs.tar.gz",
+    "LocalFileName": "561800F1FF07E132DB44F17E6A5BA42892E9C1A2C16ACC8E4A836C875D58C9B1.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/openwrt/25.12/amd64/default/20261204_11%3A57/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/openwrt/25.12/amd64/default/20261205_11%3A57/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "411253339A2910F6FB4E5ABEEBF81AA38324C3683156C04A0331F6243F7C9F08",
-    "Size": 5707624,
+    "Digest": "561800F1FF07E132DB44F17E6A5BA42892E9C1A2C16ACC8E4A836C875D58C9B1",
+    "Size": 5705212,
     "Tags": [
       "25.12"
     ]
@@ -865,16 +865,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "snapshot",
-    "Url": "https://images.linuxcontainers.org/images/openwrt/snapshot/amd64/default/20261204_11%3A57/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/openwrt/snapshot/amd64/default/20261205_11%3A57/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "6BA3032E6A2AD8BE5266845A70BDDFA65D6EDE72F758B342248DEBC6B7299FA1.rootfs.tar.gz",
+    "LocalFileName": "13AA2FB57AB52F0B43C6EE04F092FAE280C42EAD34AAF5B02C9C254E08156B81.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/openwrt/snapshot/amd64/default/20261204_11%3A57/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/openwrt/snapshot/amd64/default/20261205_11%3A57/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "6BA3032E6A2AD8BE5266845A70BDDFA65D6EDE72F758B342248DEBC6B7299FA1",
-    "Size": 6008448,
+    "Digest": "13AA2FB57AB52F0B43C6EE04F092FAE280C42EAD34AAF5B02C9C254E08156B81",
+    "Size": 6008656,
     "Tags": [
       "snapshot"
     ]
@@ -887,16 +887,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "10",
-    "Url": "https://images.linuxcontainers.org/images/oracle/10/amd64/default/20261203_07%3A51/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/oracle/10/amd64/default/20261206_07%3A46/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "2808F213FEAB849FCF5AC7CBA52ADCF2B650BAE9693580C566C696BDD0B0E53F.rootfs.tar.gz",
+    "LocalFileName": "7A042C1DBAEB8B14B34E2554A9897B719E0695B6A1347F2186D77945D4989759.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/oracle/10/amd64/default/20261203_07%3A51/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/oracle/10/amd64/default/20261206_07%3A46/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "2808F213FEAB849FCF5AC7CBA52ADCF2B650BAE9693580C566C696BDD0B0E53F",
-    "Size": 85016980,
+    "Digest": "7A042C1DBAEB8B14B34E2554A9897B719E0695B6A1347F2186D77945D4989759",
+    "Size": 85041636,
     "Tags": [
       "10"
     ]
@@ -909,16 +909,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "8",
-    "Url": "https://images.linuxcontainers.org/images/oracle/8/amd64/default/20261203_07%3A46/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/oracle/8/amd64/default/20261206_08%3A12/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "3DFB63B5EFE6E2DD9E40D7CB43CA3B2E9CF18FFFC0D7B3EF439B98C6D187CEC3.rootfs.tar.gz",
+    "LocalFileName": "178160430A37D557E3FADC51E81036FE8910AFDBB7CA454B8D99B4E06ED9004E.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/oracle/8/amd64/default/20261203_07%3A46/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/oracle/8/amd64/default/20261206_08%3A12/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "3DFB63B5EFE6E2DD9E40D7CB43CA3B2E9CF18FFFC0D7B3EF439B98C6D187CEC3",
-    "Size": 109348664,
+    "Digest": "178160430A37D557E3FADC51E81036FE8910AFDBB7CA454B8D99B4E06ED9004E",
+    "Size": 112152908,
     "Tags": [
       "8"
     ]
@@ -931,16 +931,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "9",
-    "Url": "https://images.linuxcontainers.org/images/oracle/9/amd64/default/20261203_07%3A46/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/oracle/9/amd64/default/20261206_07%3A51/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "161F2DE805F9E40334B45D97B21C83AAD86F214AC15FF74A70ED1DDCEEA58F78.rootfs.tar.gz",
+    "LocalFileName": "E8609A66585C1FF52C877DC5A33043C288290C52AA415528EB8DB7D60DCB67C0.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/oracle/9/amd64/default/20261203_07%3A46/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/oracle/9/amd64/default/20261206_07%3A51/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "161F2DE805F9E40334B45D97B21C83AAD86F214AC15FF74A70ED1DDCEEA58F78",
-    "Size": 87908956,
+    "Digest": "E8609A66585C1FF52C877DC5A33043C288290C52AA415528EB8DB7D60DCB67C0",
+    "Size": 87935852,
     "Tags": [
       "9"
     ]
@@ -953,16 +953,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "8.x",
-    "Url": "https://images.linuxcontainers.org/images/plamo/8.x/amd64/default/20261205_01%3A33/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/plamo/8.x/amd64/default/20261206_01%3A33/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "BF4EC3F7069C88195680F73561DE74DE7A35243B4899FC14A69E2C5A70A143DF.rootfs.tar.gz",
+    "LocalFileName": "B8A360FA7ACA2F07F902E4021CAC5C54293DDFB9985CBCD402F5298A5DED703D.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/plamo/8.x/amd64/default/20261205_01%3A33/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/plamo/8.x/amd64/default/20261206_01%3A33/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "BF4EC3F7069C88195680F73561DE74DE7A35243B4899FC14A69E2C5A70A143DF",
-    "Size": 292185344,
+    "Digest": "B8A360FA7ACA2F07F902E4021CAC5C54293DDFB9985CBCD402F5298A5DED703D",
+    "Size": 292169344,
     "Tags": [
       "8.x"
     ]
@@ -975,16 +975,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "9.x",
-    "Url": "https://images.linuxcontainers.org/images/plamo/9.x/amd64/default/20261205_01%3A33/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/plamo/9.x/amd64/default/20261206_01%3A33/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "25D29051DA69BA9DA95655E986034614DA873E54EAC86F88E6F11FBDB3DEC160.rootfs.tar.gz",
+    "LocalFileName": "6EF297285B15B1CA55226915C75F8778148C6978E39FA5463278E01BC0AF3C67.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/plamo/9.x/amd64/default/20261205_01%3A33/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/plamo/9.x/amd64/default/20261206_01%3A33/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "25D29051DA69BA9DA95655E986034614DA873E54EAC86F88E6F11FBDB3DEC160",
-    "Size": 307168044,
+    "Digest": "6EF297285B15B1CA55226915C75F8778148C6978E39FA5463278E01BC0AF3C67",
+    "Size": 307179564,
     "Tags": [
       "9.x"
     ]
@@ -997,16 +997,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "10",
-    "Url": "https://images.linuxcontainers.org/images/rockylinux/10/amd64/default/20261205_02%3A06/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/rockylinux/10/amd64/default/20261206_02%3A06/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "1147F0DD38502AC5E664CFDB954ECA3633F38C3FFABEA1076D3ED51ECA076C77.rootfs.tar.gz",
+    "LocalFileName": "33F6D5BAAAC6438BF5F9E587B4028B55A8EFA86F0B99B5603D74E47368DE9BEA.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/rockylinux/10/amd64/default/20261205_02%3A06/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/rockylinux/10/amd64/default/20261206_02%3A06/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "1147F0DD38502AC5E664CFDB954ECA3633F38C3FFABEA1076D3ED51ECA076C77",
-    "Size": 84648836,
+    "Digest": "33F6D5BAAAC6438BF5F9E587B4028B55A8EFA86F0B99B5603D74E47368DE9BEA",
+    "Size": 84667824,
     "Tags": [
       "10"
     ]
@@ -1019,16 +1019,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "8",
-    "Url": "https://images.linuxcontainers.org/images/rockylinux/8/amd64/default/20261205_02%3A06/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/rockylinux/8/amd64/default/20261206_02%3A06/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "48B0DCE970227AF5DED011ED3611F3DCE2A266F206336EA543A2BEF1D26F3E52.rootfs.tar.gz",
+    "LocalFileName": "3025B02ED94A2F359C7094AF2E7BE73E3B6A01E2ADF407642AF0827E85C73BF9.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/rockylinux/8/amd64/default/20261205_02%3A06/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/rockylinux/8/amd64/default/20261206_02%3A06/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "48B0DCE970227AF5DED011ED3611F3DCE2A266F206336EA543A2BEF1D26F3E52",
-    "Size": 115395252,
+    "Digest": "3025B02ED94A2F359C7094AF2E7BE73E3B6A01E2ADF407642AF0827E85C73BF9",
+    "Size": 115301416,
     "Tags": [
       "8"
     ]
@@ -1041,16 +1041,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "9",
-    "Url": "https://images.linuxcontainers.org/images/rockylinux/9/amd64/default/20261205_02%3A06/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/rockylinux/9/amd64/default/20261206_02%3A06/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "9A0747908A6E9ADD2A4B13E99D3A0C939CEB57B9FB927C91C4DD263040C36F95.rootfs.tar.gz",
+    "LocalFileName": "6A071C79C350B4474C50958FDCE7C76128423B7B95B9400791DFCD083FD168CC.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/rockylinux/9/amd64/default/20261205_02%3A06/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/rockylinux/9/amd64/default/20261206_02%3A06/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "9A0747908A6E9ADD2A4B13E99D3A0C939CEB57B9FB927C91C4DD263040C36F95",
-    "Size": 107543524,
+    "Digest": "6A071C79C350B4474C50958FDCE7C76128423B7B95B9400791DFCD083FD168CC",
+    "Size": 107560000,
     "Tags": [
       "9"
     ]
@@ -1063,16 +1063,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "15.0",
-    "Url": "https://images.linuxcontainers.org/images/slackware/15.0/amd64/default/20261204_23%3A08/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/slackware/15.0/amd64/default/20261205_23%3A08/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "592B601214CF45A6F6D34336D6DB6323E5B2B654EAE26289AAA80682F1333FCC.rootfs.tar.gz",
+    "LocalFileName": "C115BE17D369A2DB932AFD2048BAF9BB6B0003A44D35B92F4D57C6A6A2E187E1.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/slackware/15.0/amd64/default/20261204_23%3A08/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/slackware/15.0/amd64/default/20261205_23%3A08/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "592B601214CF45A6F6D34336D6DB6323E5B2B654EAE26289AAA80682F1333FCC",
-    "Size": 94970504,
+    "Digest": "C115BE17D369A2DB932AFD2048BAF9BB6B0003A44D35B92F4D57C6A6A2E187E1",
+    "Size": 94905320,
     "Tags": [
       "15.0"
     ]
@@ -1085,16 +1085,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "current",
-    "Url": "https://images.linuxcontainers.org/images/slackware/current/amd64/default/20261204_23%3A08/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/slackware/current/amd64/default/20261205_23%3A08/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "2CE63D8FF3EF81A54DAFE4587F69AA2D16B0BD059CA722C8454A98E97CF4D8A2.rootfs.tar.gz",
+    "LocalFileName": "BF2430E710132A4336A7A1036F05E3184D86293AD27297B9FA027EF476DEB7EE.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/slackware/current/amd64/default/20261204_23%3A08/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/slackware/current/amd64/default/20261205_23%3A08/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "2CE63D8FF3EF81A54DAFE4587F69AA2D16B0BD059CA722C8454A98E97CF4D8A2",
-    "Size": 143165124,
+    "Digest": "BF2430E710132A4336A7A1036F05E3184D86293AD27297B9FA027EF476DEB7EE",
+    "Size": 143136836,
     "Tags": [
       "current"
     ]
@@ -1107,16 +1107,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "jammy",
-    "Url": "https://images.linuxcontainers.org/images/ubuntu/jammy/amd64/default/20261204_07%3A42/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/ubuntu/jammy/amd64/default/20261205_07%3A42/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "D3F86462CA3FEFD43D650953644F49E37370AE1CD65BC29131B7B7D4CBE35485.rootfs.tar.gz",
+    "LocalFileName": "CC875CF49B08084496DC498277A845B5D2CFD3A4A5A8206C17CC417B00F15029.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/ubuntu/jammy/amd64/default/20261204_07%3A42/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/ubuntu/jammy/amd64/default/20261205_07%3A42/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "D3F86462CA3FEFD43D650953644F49E37370AE1CD65BC29131B7B7D4CBE35485",
-    "Size": 137218920,
+    "Digest": "CC875CF49B08084496DC498277A845B5D2CFD3A4A5A8206C17CC417B00F15029",
+    "Size": 137295488,
     "Tags": [
       "jammy"
     ]
@@ -1129,16 +1129,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "noble",
-    "Url": "https://images.linuxcontainers.org/images/ubuntu/noble/amd64/default/20261204_07%3A42/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/ubuntu/noble/amd64/default/20261205_07%3A42/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "377B3A12EA557A8D9CE089797717A13296858173920561FAFE7BD510E2FD6195.rootfs.tar.gz",
+    "LocalFileName": "37E5C58B2A987CC2CCFB0538CE0C060289730134BA45E0EE2804DA3CE3AF8462.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/ubuntu/noble/amd64/default/20261204_07%3A42/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/ubuntu/noble/amd64/default/20261205_07%3A42/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "377B3A12EA557A8D9CE089797717A13296858173920561FAFE7BD510E2FD6195",
-    "Size": 130710212,
+    "Digest": "37E5C58B2A987CC2CCFB0538CE0C060289730134BA45E0EE2804DA3CE3AF8462",
+    "Size": 130789940,
     "Tags": [
       "noble"
     ]
@@ -1151,16 +1151,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "resolute",
-    "Url": "https://images.linuxcontainers.org/images/ubuntu/resolute/amd64/default/20261204_07%3A42/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/ubuntu/resolute/amd64/default/20261205_07%3A42/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "B0140A122EDEF3AD35AAD6FA1C8FFFC4AEDDFC852C2B3C7C0DC2ABCB9398BF21.rootfs.tar.gz",
+    "LocalFileName": "6E759B7B095440647F74C5BA2D46C4A4C16D78612E9FDD8304C9A65D5B564D5A.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/ubuntu/resolute/amd64/default/20261204_07%3A42/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/ubuntu/resolute/amd64/default/20261205_07%3A42/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "B0140A122EDEF3AD35AAD6FA1C8FFFC4AEDDFC852C2B3C7C0DC2ABCB9398BF21",
-    "Size": 128950704,
+    "Digest": "6E759B7B095440647F74C5BA2D46C4A4C16D78612E9FDD8304C9A65D5B564D5A",
+    "Size": 128991960,
     "Tags": [
       "resolute"
     ]
@@ -1173,16 +1173,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "stonking",
-    "Url": "https://images.linuxcontainers.org/images/ubuntu/stonking/amd64/default/20261204_07%3A42/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/ubuntu/stonking/amd64/default/20261205_07%3A42/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "84D357360994D77336EBCA067E4F8DCBDB467C2BABF917FC4B2BF4178786B565.rootfs.tar.gz",
+    "LocalFileName": "472B9232B9F14B73386B03AA750910F70024FE3A15DF11FC4688C98120121A01.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/ubuntu/stonking/amd64/default/20261204_07%3A42/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/ubuntu/stonking/amd64/default/20261205_07%3A42/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "84D357360994D77336EBCA067E4F8DCBDB467C2BABF917FC4B2BF4178786B565",
-    "Size": 124481492,
+    "Digest": "472B9232B9F14B73386B03AA750910F70024FE3A15DF11FC4688C98120121A01",
+    "Size": 124493768,
     "Tags": [
       "stonking"
     ]
@@ -1195,16 +1195,16 @@
     "Username": "root",
     "Uid": 0,
     "Release": "current",
-    "Url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/default/20261204_17%3A10/rootfs.tar.xz",
+    "Url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/default/20261205_17%3A10/rootfs.tar.xz",
     "Configured": false,
-    "LocalFileName": "7AC2A75CF2C8DF34A0B8043610BBC8927C3CFA4FFF44E91CA5322367D8E595EC.rootfs.tar.gz",
+    "LocalFileName": "314EE480CFF3D183C013E8144FF1B01234EFCD855AC4222DEE02009B9DB5F0B4.rootfs.tar.gz",
     "Hash": {
-      "Url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/default/20261204_17%3A10/SHA256SUMS",
+      "Url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/default/20261205_17%3A10/SHA256SUMS",
       "Type": "sums",
       "Algorithm": "SHA256"
     },
-    "Digest": "7AC2A75CF2C8DF34A0B8043610BBC8927C3CFA4FFF44E91CA5322367D8E595EC",
-    "Size": 132341040,
+    "Digest": "314EE480CFF3D183C013E8144FF1B01234EFCD855AC4222DEE02009B9DB5F0B4",
+    "Size": 132348020,
     "Tags": [
       "current"
     ]
